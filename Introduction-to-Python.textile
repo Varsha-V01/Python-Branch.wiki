@@ -1,0 +1,30 @@
+* Python is a scripting as well as general purpose programming language.
+
+* Python is Interpreted − Python is processed at run-time by the interpreter. We do not need to compile our program before executing it. 
+
+* Python is Interactive − We can actually sit at a Python prompt and interact with the interpreter directly to write our programs.
+
+* Python is Object-Oriented − Python supports Object-Oriented style or technique of programming that encapsulates code within objects.
+
+* Python is case sensitive.
+
+* Lines and Indentations - Python provides no braces to indicate blocks of code for class and function definitions or flow control. Blocks of code are denoted by line indentation, which is rigidly enforced.The number of spaces in the indentation is variable, but all statements within the block must be indented the same amount. 
+
+* Multi-Line Statements - Statements in Python typically end with a new line. Python does, however, allow the use of the line continuation character (\) to denote that the line should continue. For example −
+
+total = item_one + \
+        item_two + \
+        item_three
+
+Statements contained within the [], {}, or () brackets do not need to use the line continuation character
+
+* Variables - They are nothing but reserved memory locations to store values. Python variables do not need explicit declaration to reserve memory space. The declaration happens automatically when we assign a value to a variable. Python allows us to assign a single value to several variables simultaneously. For example −
+
+a = b = c = 1
+Here, an integer object is created with the value 1, and all three variables are assigned to the same memory location. We can also assign multiple objects to multiple variables. For example −
+
+a,b,c = 1,2,"john"
+Here, two integer objects with values 1 and 2 are assigned to variables a and b respectively, and one string object with the value "john" is assigned to the variable c.
+
+
+
