@@ -39,3 +39,18 @@ string_2 = "place"
 print "Let's not go to %s. 'Tis a silly %s." % (string_1, string_2)
 
 
+# if conditions
+
+if condition:
+   body
+elif condition:
+   body
+else:
+   body
+
+#input from console
+raw_input() accepts a string, prints it, and then waits for the user to type something and press Enter 
+
+name = raw_input("what is your name?")
+
+
