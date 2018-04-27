@@ -53,4 +53,13 @@ raw_input() accepts a string, prints it, and then waits for the user to type som
 
 name = raw_input("what is your name?")
 
+# functions
+defining a function:
+def function_name(parameters):
+   body
+
+calling function:
+function_name(parameters)
+
+
 
