@@ -61,5 +61,32 @@ def function_name(parameters):
 calling function:
 function_name(parameters)
 
+# modules:
+A module is a file that contains definitions—including variables and functions—that we can use once it is imported.
+
+import module_name
+
+module_name.function_name()
+
+Eg:
+
+import math               from math import sqrt
+print math.sqrt(25)       print sqrt(25)
+
+in first example we are importing whole "math" module so we need to specify module name before using the function
+in example 2 we are only importing sqrt function so we need not use module name to call the function.
+
+If we want to uses all the variables and function from a module and do not want to keep typing module name before function or variable; we can import all the components.
+
+from math import *
+
+# the code will show you everything available in the math module 
+
+import math # Imports the math module
+everything = dir(math) # Sets everything to a list of things from math
+print everything # Prints 'em all!
+ 
+output:
+['__doc__', '__name__', '__package__', 'acos', 'acosh', 'asin', 'asinh', 'atan', 'atan2', 'atanh', 'ceil', 'copysign', 'cos', 'cosh', 'degrees', 'e', 'erf', 'erfc', 'exp', 'expm1', 'fabs', 'factorial', 'floor', 'fmod', 'frexp', 'fsum', 'gamma', 'hypot', 'isinf', 'isnan', 'ldexp', 'lgamma', 'log', 'log10', 'log1p', 'modf', 'pi', 'pow', 'radians', 'sin', 'sinh', 'sqrt', 'tan', 'tanh', 'trunc']
 
 
