@@ -34,3 +34,18 @@ Tuple - A tuple is another sequence data type that is similar to the list.
 Dictionary - Python's dictionaries are kind of hash table type. They work like associative arrays or hashes consisting of key-value pairs. 
 
 Lists are enclosed in brackets ( [ ] ) and their elements and size can be changed, while tuples are enclosed in parentheses ( ( ) ) and cannot be updated. Tuples can be thought of as read-only lists.
+
+* Creating Lists:
+
+Creating an empty list:	sample_list=[]	
+
+Creating a list with known size and known elements:
+sample_list1=["Mark",5,"Jack",9, "Chan",5]
+sample_list2=["Mark","Jack", "Chan"]	
+List can store both homogeneous and heterogeneous elements
+
+Creating a list with known size and unknown elements:
+sample_list=[None]*5
+None denotes an unknown value in Python
+
+
