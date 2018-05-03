@@ -49,6 +49,7 @@ else:
    body
 
 #input from console
+input() 
 raw_input() accepts a string, prints it, and then waits for the user to type something and press Enter 
 
 name = raw_input("what is your name?")
@@ -88,5 +89,18 @@ print everything # Prints 'em all!
  
 output:
 ['__doc__', '__name__', '__package__', 'acos', 'acosh', 'asin', 'asinh', 'atan', 'atan2', 'atanh', 'ceil', 'copysign', 'cos', 'cosh', 'degrees', 'e', 'erf', 'erfc', 'exp', 'expm1', 'fabs', 'factorial', 'floor', 'fmod', 'frexp', 'fsum', 'gamma', 'hypot', 'isinf', 'isnan', 'ldexp', 'lgamma', 'log', 'log10', 'log1p', 'modf', 'pi', 'pow', 'radians', 'sin', 'sinh', 'sqrt', 'tan', 'tanh', 'trunc']
+
+
+# For loop
+
+for number in range (start, end, step):
+    print("The current number is ", number)
+
+range is a function 
+in is a keyword
+
+To stop a loop or break away from it we can use break statement.
+To skip the remaining portion of loop statements and continue with the next iteration, we can use continue statement.
+Pass is a statement used to do nothing. On encountering pass, nothing will be executed and counter will move to the next applicable statement.
 
 
