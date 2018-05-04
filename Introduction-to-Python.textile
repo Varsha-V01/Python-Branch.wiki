@@ -28,7 +28,7 @@ Here, two integer objects with values 1 and 2 are assigned to variables a and b 
 
 * Standard data types - 
 Numbers
-String
+String : anything enclosed in a single quote or double quote is considered to be a string. Strings are also IMMUTABLE.
 List -  A list contains items separated by commas and enclosed within square brackets ([]).
 Tuple - A tuple is another sequence data type that is similar to the list.
 Dictionary - Python's dictionaries are kind of hash table type. They work like associative arrays or hashes consisting of key-value pairs. 
@@ -47,5 +47,21 @@ List can store both homogeneous and heterogeneous elements
 Creating a list with known size and unknown elements:
 sample_list=[None]*5
 None denotes an unknown value in Python
+
+
+* SETS:
+A set is an un-ordered group of values with no duplicate entries. Set can be created by using the keyword set or by using curly braces {}. set function is used to eliminate duplicate values in a list.
+
+Removing duplicates from list:
+new_list = set(list)
+
+Common elements between setA and setB:
+setA & setB	
+
+Elements that are only in setA:	
+setA - setB
+
+Merges elements of setA and setB:
+setA | setB
 
 
