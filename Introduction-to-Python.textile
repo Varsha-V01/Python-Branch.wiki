@@ -80,4 +80,4 @@ ValueError : When we use a valid data type for an argument of a built-in functio
 
 Python allows us to handle different errors that can occur separately, i.e, we can have different actions or messages for every unique error that occurs.
 
-
+A finally block of statement is an optional part of the try-except statements. A code written inside the finally block will ALWAYS be executed.
