@@ -81,3 +81,7 @@ ValueError : When we use a valid data type for an argument of a built-in functio
 Python allows us to handle different errors that can occur separately, i.e, we can have different actions or messages for every unique error that occurs.
 
 A finally block of statement is an optional part of the try-except statements. A code written inside the finally block will ALWAYS be executed.
+
+
+Module & Packages:
+Code organization is done through modules and packages! A module is nothing but a normal python file with a .py extension. A package is just a normal folder which contains an empty file who’s name is __init__.py. Since package is a folder it can store many python modules/files in it.  
