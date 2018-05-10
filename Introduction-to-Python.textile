@@ -85,3 +85,72 @@ A finally block of statement is an optional part of the try-except statements. A
 
 Module & Packages:
 Code organization is done through modules and packages! A module is nothing but a normal python file with a .py extension. A package is just a normal folder which contains an empty file who’s name is __init__.py. Since package is a folder it can store many python modules/files in it.  
+
+Project --> Package --> Module
+
+If we want to access particular module into other module of same package; we can import them
+
+from package_name import module_name
+   OR
+from package_name.module_name
+
+module_name.function_name()
+  OR
+package_name.module_name.function_name()
+
+
+* Built in functions for string:
+name.count(“a”)	:Returns the count of a given set of characters. Returns 0 if not found
+
+name.replace(“a”,”A”) :Returns a new string by replacing a set of characters with another set of characters. It does not modify the original string
+
+name.find(“a”) :Returns the first index position of a given set of characters
+
+name.startswith(“Ra”) : Checks if a string starts with a specific set of characters, returns true or false accordingly.
+
+name.endswith(“ha”) : Checks if a string ends with a specific set of characters, returns true or false accordingly.
+
+name.isdigit() : Checks if all the characters in the string are numbers, returns true or false accordingly.
+
+name.upper() : Converts the lowercase letters in string to uppercase
+
+name.lower() : Converts the uppercase letters in string to lowercase
+
+name.split(“a”) : Splits string according to delimiter and returns the list of substring. Space is considered as the default delimiter.
+
+* Built_in functions for list
+
+num_list.append(60) : Adds an element to end of list
+
+num_list.index(10) : Returns the index position of the element.
+In case of multiple occurrence of the element, returns the index of the first occurrence.
+Throws ValueError, if the element is not found
+
+num_list.insert(3,60) : Inserts an element at a given position
+
+num_list.pop(3) : Removes and returns the element at given index position from the list
+
+num_list.remove(30) : Removes the first occurring element whose value is 30
+
+num_list.sort() : Sorts the list in ascending order
+
+num_list.reverse() : Reverses the list
+
+
+* Python has inbuilt modules called time and datetime. 
+
+
+time.gmtime() : Returns the current GM time
+time.localtime() : Returns the current time based on the current locality
+time.strftime(t,format)	: Converts t to a string as specified by the format argument and returns it.
+Where t is the time returned by time.gmtime() or time.localtime(). It is optional, default value is current time as returned by time.localtime()
+datetime.datetime.strptime (date_string, format) : Converts a date string in the specified format to a datetime value and returns it
+datetime.date.today() : Returns the current local date
+
+
+* File handling:
+
+open(file_path,operation) : This method is used to open the file for the specified operation. The operation can either be r,w,a for read, write and append.
+close() : This method is used to close a file which is already open.
+write()	: This method is used to write a string to a file, if file is present. If not, it creates the file and writes the string into it.
+read()	: This method is used to read all the contents of a file into a string.
