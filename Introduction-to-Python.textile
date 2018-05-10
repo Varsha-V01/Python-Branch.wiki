@@ -136,6 +136,9 @@ num_list.sort() : Sorts the list in ascending order
 
 num_list.reverse() : Reverses the list
 
+* Built-in Dictionary functions:
+crew_details.get("Pilot") : Returns the value for given key. If the given key is not found, returns None
+crew_details.update({"Flight Attendant":"Jane", "Co-pilot":"Henry"}):	Updates the dictionary with the given key-value pairs. If a key-value pair is already existing, it will be overwritten, otherwise it will be added to the dictionary
 
 * Python has inbuilt modules called time and datetime. 
 
